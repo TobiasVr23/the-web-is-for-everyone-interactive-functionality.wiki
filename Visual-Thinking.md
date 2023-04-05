@@ -1,4 +1,4 @@
-# 1 Analyseren
+# 1: Analyseren
 Voor dit project is de bedoeling om iets achter te kunnen laten op de Visual Thinking website.
 Als eerste heb ik de instructions doorgelezen voor deze opdracht en vervolgens ben ik begonnen met het kiezen van een user-story.
 ## User Story
@@ -23,7 +23,7 @@ Alle communicatie gaat via Microsoft Teams of op locatie.
 ### Aangeboden content
 Er is een API waar alle benodigde data in staat. Ook is er een styleguide waar ik gebruik van kan maken
 
-# 2 Ontwerpen
+# 2: Ontwerpen
 Voor het ontwerpen heb ik inspiratie gehaald van een al aangeboden prototype van Visual Thinking, deze is al gemaakt volgens de styleguide dus het was erg handig om te raadplegen.
 <br>
 ![Schermopname (62)](https://user-images.githubusercontent.com/112855854/230092971-34055b06-7405-4121-9b18-9f425772fc0e.png)
@@ -37,5 +37,11 @@ Grove schets:
 
 <img src="https://user-images.githubusercontent.com/112855854/223400962-3384d90b-9304-4f01-92b5-db42eb0451a1.png" width=40% height=40%> <img src="https://user-images.githubusercontent.com/112855854/223402820-22725371-d04b-44d2-8f4a-3736719326ee.png" width=40% height=40%>
 
-# Bouwen
+# 3: Bouwen
+Eerst ben ik begonnen met het downloaden van de juiste files, dit deed ik door ```npm install``` en ```npm start``` uit te voeren.
+Vervolgens heb ik de API toegevoegd, dat deed ik op deze wijze:
+
+
+# 4: Integreren
+# 5: Testen
 

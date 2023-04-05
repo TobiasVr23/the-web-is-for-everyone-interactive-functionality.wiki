@@ -30,8 +30,8 @@ Voor het ontwerpen heb ik inspiratie gehaald van een al aangeboden prototype van
 <br>
 Hierna heb ik schetsen gemaakt:
 <br>
-Hier een afbeelding van de grove schets ervan:
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Dit is mijn breakdown schets: 
+Grove schets:
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Breakdown schets: 
 
 
 <img src="https://user-images.githubusercontent.com/112855854/223400962-3384d90b-9304-4f01-92b5-db42eb0451a1.png" width=40% height=40%> <img src="https://user-images.githubusercontent.com/112855854/223402820-22725371-d04b-44d2-8f4a-3736719326ee.png" width=40% height=40%>

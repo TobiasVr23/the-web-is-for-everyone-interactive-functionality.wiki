@@ -44,13 +44,14 @@ Deze code heb ik gebruikt om de methodes in te laden van de API:
 <br>
 ![Schermopname (63)](https://user-images.githubusercontent.com/112855854/230100501-0f9a2a3a-41e4-4ada-b94f-2867ebfb26be.png)
 <br>
-Dit zijn de variables die ik heb gebruikt:
+Dit zijn de variabelen die ik heb gebruikt:
 <br>
 ![Schermopname (64)](https://user-images.githubusercontent.com/112855854/230101761-4ca14b07-df6d-4601-9c17-749758ab145a.png)
 <br>
-
-
-
+Dit is de html voor het insturen van de comments:
+<br>
+![Schermopname (65)](https://user-images.githubusercontent.com/112855854/230104141-2d99357d-9c17-4ae7-a3f4-e8b1c629e9be.png)
+<br>
 
 # 4: Integreren
 # 5: Testen

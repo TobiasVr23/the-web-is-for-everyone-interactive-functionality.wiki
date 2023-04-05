@@ -22,3 +22,10 @@ Deze website is bedoeld voor studenten en leerkrachten.
 Alle communicatie gaat via Microsoft Teams of op locatie.
 ### Aangeboden content
 Er is een API waar alle benodigde data in staat. Ook is er een styleguide waar ik gebruik van kan maken
+
+# Ontwerpen
+Voor het ontwerpen heb ik inspiratie gehaald van een al aangeboden prototype van Visual Thinking, deze is al gemaakt volgens de styleguide dus het was erg handig om te raadplegen
+![Schermopname (62)](https://user-images.githubusercontent.com/112855854/230092971-34055b06-7405-4121-9b18-9f425772fc0e.png)
+Hierna heb ik schetsen gemaakt:
+<img src="https://user-images.githubusercontent.com/112855854/223400962-3384d90b-9304-4f01-92b5-db42eb0451a1.png" width=60% height=60%>
+

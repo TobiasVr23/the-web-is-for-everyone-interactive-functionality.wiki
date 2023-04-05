@@ -48,7 +48,7 @@ Dit zijn de variabelen die ik heb gebruikt:
 <br>
 ![Schermopname (64)](https://user-images.githubusercontent.com/112855854/230101761-4ca14b07-df6d-4601-9c17-749758ab145a.png)
 <br>
-Dit is de html voor het insturen van de comments:
+Dit is de EJS voor het insturen van de comments:
 <br>
 ![Schermopname (65)](https://user-images.githubusercontent.com/112855854/230104141-2d99357d-9c17-4ae7-a3f4-e8b1c629e9be.png)
 <br>

@@ -39,7 +39,10 @@ Grove schets:
 
 # 3: Bouwen
 Eerst ben ik begonnen met het downloaden van de juiste files, dit deed ik door ```npm install``` en ```npm start``` uit te voeren.
-Vervolgens heb ik de API toegevoegd, dat deed ik op deze wijze:
+Vervolgens heb ik de API toegevoegd, dat deed ik met de code ```const url = "https://api.visualthinking.fdnd.nl/api/v1/methods?first=100";```
+Deze code heb ik gebruikt om de methodes in te laden van de API: 
+![Schermopname (63)](https://user-images.githubusercontent.com/112855854/230100501-0f9a2a3a-41e4-4ada-b94f-2867ebfb26be.png)
+
 
 
 # 4: Integreren

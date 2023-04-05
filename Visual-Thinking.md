@@ -25,7 +25,9 @@ Er is een API waar alle benodigde data in staat. Ook is er een styleguide waar i
 
 # Ontwerpen
 Voor het ontwerpen heb ik inspiratie gehaald van een al aangeboden prototype van Visual Thinking, deze is al gemaakt volgens de styleguide dus het was erg handig om te raadplegen.
+<br>
 ![Schermopname (62)](https://user-images.githubusercontent.com/112855854/230092971-34055b06-7405-4121-9b18-9f425772fc0e.png)
+<br>
 Hierna heb ik schetsen gemaakt:
 <br>
 Hier een afbeelding van de grove schets ervan:

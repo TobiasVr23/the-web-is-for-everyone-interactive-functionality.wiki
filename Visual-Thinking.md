@@ -67,4 +67,6 @@ Om deze website live te krijgen heb ik Cyclic.sh gebruikt, hierbij heb ik simpel
 ![Schermopname (60)](https://user-images.githubusercontent.com/112855854/229740666-4ea41a7c-7bfc-4729-a278-2c2759bdeeb1.png)
 
 # 5: Testen
-
+Ik heb mijn website gepresenteerd en hier om feedback gevraagd wat er beter kon en wat al goed was.
+<br>
+![image](https://user-images.githubusercontent.com/112855854/230358414-2e66fb50-f6d9-4377-b3aa-e3f89a5a9bec.png)
